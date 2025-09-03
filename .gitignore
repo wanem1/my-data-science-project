@@ -1,0 +1,4 @@
+"__pycache__/" 
+# Ignore Visual Studio cache
+.vs/
+*.vsidx
